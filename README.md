@@ -24,4 +24,4 @@ The optional throat-width module requires PoreSpy, SciPy and scikit-image.
 
 ## Data sources
 
-[Synthetic images by Fengrui Wang (CC BY 4.0)](https://github.com/WFreshmanDo/synthetic-porous-media-dataset) · [Rock images by Geng et al. (2024)](https://github.com/gengshaoyang/2D-porous-media-images)
+Synthetic images by Fengrui Wang (CC BY 4.0) · [Rock images by Geng et al. (2024)](https://github.com/gengshaoyang/2D-porous-media-images)
